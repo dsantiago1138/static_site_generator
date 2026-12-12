@@ -1,0 +1,17 @@
+body {
+    text-align: center;
+    padding-top: 20%;
+    background-color: crimson;
+}
+
+h1, a {
+    font-size: 400%;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: limegreen;
+}
+
+#fuck-link {
+    font-size: 120%;
+    background-color: black;
+}
